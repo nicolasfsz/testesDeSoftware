@@ -1,0 +1,16 @@
+processo de seleção de classes
+
+1-para selecionar apenas coloquei o nome do elemento
+2-para selecionar apenas coloquei o nome da elemento
+3-para selecionar o elemento q tenha id ultilizei #
+4-para selecionar o elementoq estava dentro de outra ultilizei o espaço ex: plate apple
+5-mesmo método mas agora o elemento tinha id, ex: plate#fancy pickle
+6-para selecionar elementos com classe ultilizo o . ex: apple.small
+7-mesma coisa
+8-para selecionar elementos especificos com classe dentro de outro elementos ex: bento orange.small
+9-para selecionar vários elementos ultilizei: plate, bento
+10-para selecionar vários elementos utilizo *
+11-para selecionar vários elementos que estão dentro de outro elemento ultilizei: plate *
+12-para selecionar um elemento depois de outro elemento ultilizei: plate + apple
+13-para selecionar um elemento depois de outro elemento ultilizei: bento ~ pickle
+14-para selecionar  plate > apple
